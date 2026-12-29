@@ -1,11 +1,11 @@
 # Tour de contrôle des achats
 
-[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#projets)
+[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#tour)
 
 > **On coche ses choix, et on voit tout de suite si l’année finit sous le budget.**  
 > *Tick your choices and see right away whether the year ends under budget.*
 
-<img src="./images/apercu.gif" alt="Tour de contrôle des achats en mouvement" width="100%">
+<a href="https://jeffersonkuku.github.io/#tour"><img src="./images/apercu.gif" alt="Tour de contrôle des achats en mouvement" width="100%"></a>
 
 ## En 30 secondes
 

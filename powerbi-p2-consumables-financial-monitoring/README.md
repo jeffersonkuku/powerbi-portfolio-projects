@@ -1,11 +1,11 @@
 # Achats et sous-traitance
 
-[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#projets)
+[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#p2)
 
 > **Payer, bloquer, appeler ou renégocier : chaque graphique mène à une décision.**  
 > *Pay, hold, call or renegotiate: every chart leads to a decision.*
 
-<img src="./images/apercu.gif" alt="Achats et sous-traitance en mouvement" width="100%">
+<a href="https://jeffersonkuku.github.io/#p2"><img src="./images/apercu.gif" alt="Achats et sous-traitance en mouvement" width="100%"></a>
 
 ## En 30 secondes
 

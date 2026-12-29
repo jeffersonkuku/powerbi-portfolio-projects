@@ -1,11 +1,11 @@
 # Budget des consommables
 
-[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#projets)
+[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#bud)
 
 > **Le budget est un réservoir : on voit le jour où il sera vide.**  
 > *The budget is a tank: see the day it runs dry.*
 
-<img src="./images/apercu.gif" alt="Budget des consommables en mouvement" width="100%">
+<a href="https://jeffersonkuku.github.io/#bud"><img src="./images/apercu.gif" alt="Budget des consommables en mouvement" width="100%"></a>
 
 ## En 30 secondes
 

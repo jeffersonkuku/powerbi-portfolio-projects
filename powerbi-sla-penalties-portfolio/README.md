@@ -1,11 +1,11 @@
 # Délais et pénalités
 
-[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#projets)
+[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#sla)
 
 > **Dans quel ordre traiter les demandes pour payer le moins de pénalités ?**  
 > *Which request comes first, so that penalties stay as low as possible?*
 
-<img src="./images/apercu.gif" alt="Délais et pénalités en mouvement" width="100%">
+<a href="https://jeffersonkuku.github.io/#sla"><img src="./images/apercu.gif" alt="Délais et pénalités en mouvement" width="100%"></a>
 
 ## En 30 secondes
 

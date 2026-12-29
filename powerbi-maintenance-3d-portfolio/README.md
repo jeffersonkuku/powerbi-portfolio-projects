@@ -1,11 +1,11 @@
 # Des bâtiments en 3D
 
-[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#projets)
+[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo complète avec la voix (2 min 57)](https://jeffersonkuku.github.io/#bat3d)
 
 > **Un rapport Power BI de maintenance où l’on se promène en 3D, du site jusqu’à l’appareil.**  
 > *A Power BI maintenance report you can walk through in 3D, from the site down to the equipment.*
 
-<img src="./images/apercu.gif" alt="La vue 3D en mouvement" width="100%">
+<a href="https://jeffersonkuku.github.io/#bat3d"><img src="./images/apercu.gif" alt="La vue 3D en mouvement" width="100%"></a>
 
 ## En 30 secondes
 

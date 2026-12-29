@@ -1,11 +1,11 @@
 # Pilotage financier
 
-[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#projets)
+[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#fin)
 
 > **Trouver la vraie raison d’un écart, puis garder assez d’argent en banque.**  
 > *Find the real reason behind a gap, then keep enough cash in the bank.*
 
-<img src="./images/apercu.gif" alt="Pilotage financier en mouvement" width="100%">
+<a href="https://jeffersonkuku.github.io/#fin"><img src="./images/apercu.gif" alt="Pilotage financier en mouvement" width="100%"></a>
 
 ## En 30 secondes
 

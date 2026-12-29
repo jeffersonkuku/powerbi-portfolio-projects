@@ -1,11 +1,11 @@
 # Délais et écarts
 
-[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#projets)
+[← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#ecart)
 
 > **Est-on dans les temps, et où sont les écarts ?**  
 > *Are we on time, and where are the gaps?*
 
-<img src="./images/apercu.gif" alt="Délais et écarts en mouvement" width="100%">
+<a href="https://jeffersonkuku.github.io/#ecart"><img src="./images/apercu.gif" alt="Délais et écarts en mouvement" width="100%"></a>
 
 ## En 30 secondes
 
