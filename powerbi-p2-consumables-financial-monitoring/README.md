@@ -1,5 +1,7 @@
 # Achats et sous-traitance
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#p2)
 
 > **Payer, bloquer, appeler ou renégocier : chaque graphique mène à une décision.**  

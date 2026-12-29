@@ -1,5 +1,7 @@
 # Pilotage financier
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#fin)
 
 > **Trouver la vraie raison d’un écart, puis garder assez d’argent en banque.**  

@@ -1,5 +1,7 @@
 # Budget des consommables
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#bud)
 
 > **Le budget est un réservoir : on voit le jour où il sera vide.**  

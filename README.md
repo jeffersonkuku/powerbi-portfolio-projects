@@ -1,5 +1,7 @@
 # Mes rapports Power BI
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [Mon portfolio, avec une vidéo par projet](https://jeffersonkuku.github.io) · [Mon profil](https://github.com/jeffersonkuku) · [Mes applications Power Platform](https://github.com/jeffersonkuku/jefferson-Mawapanga-Saku)
 
 > **Un graphique doit aider à faire un choix, pas seulement montrer un chiffre.**  

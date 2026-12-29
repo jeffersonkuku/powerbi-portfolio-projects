@@ -1,5 +1,7 @@
 # Énergie 3D
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo complète avec la voix (2 min 44)](https://jeffersonkuku.github.io/#nrj) · [▶ Watch in English (2 min 40)](https://jeffersonkuku.github.io/?lang=en#nrj)
 
 > **Un rapport Power BI pour suivre, expliquer et réduire la consommation d’énergie de quatre sites, avec une 3D qui montre ce que dit chaque graphique.**  

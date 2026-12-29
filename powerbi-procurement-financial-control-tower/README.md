@@ -1,5 +1,7 @@
 # Tour de contrôle des achats
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#tour)
 
 > **On coche ses choix, et on voit tout de suite si l’année finit sous le budget.**  

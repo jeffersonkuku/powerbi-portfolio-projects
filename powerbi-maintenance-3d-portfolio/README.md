@@ -1,5 +1,7 @@
 # Des bâtiments en 3D
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo complète avec la voix (2 min 57)](https://jeffersonkuku.github.io/#bat3d)
 
 > **Un rapport Power BI de maintenance où l’on se promène en 3D, du site jusqu’à l’appareil.**  

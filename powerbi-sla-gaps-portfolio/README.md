@@ -1,5 +1,7 @@
 # Délais et écarts
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#ecart)
 
 > **Est-on dans les temps, et où sont les écarts ?**  

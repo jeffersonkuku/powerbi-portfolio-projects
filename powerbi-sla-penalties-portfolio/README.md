@@ -1,5 +1,7 @@
 # Délais et pénalités
 
+🇫🇷 Français · [🇬🇧 English](./README.en.md)
+
 [← Tous les projets Power BI](../README.md) · [▶ Voir la vidéo avec la voix](https://jeffersonkuku.github.io/#sla)
 
 > **Dans quel ordre traiter les demandes pour payer le moins de pénalités ?**  
